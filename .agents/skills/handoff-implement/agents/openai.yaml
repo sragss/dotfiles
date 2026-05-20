@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handoff Implement"
+  short_description: "Validate and implement review handoffs"
+  default_prompt: "Use $handoff-implement to validate this review handoff and implement the right fix."
